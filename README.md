@@ -1,4 +1,4 @@
 I’m learning Rust
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=crjeder)](https://github.com/anuraghazra/github-readme-stats)
+[![crjeder's GitHub stats](https://github-stats-extended.vercel.app/api?username=crjeder)](https://github.com/stats-organization/github-stats-extended)
 
